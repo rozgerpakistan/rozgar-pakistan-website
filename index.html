@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>روزگار پاکستان | Rozgar Pakistan</title>
+    <meta name="description" content="روزگار پاکستان — جس کا روزگار نہ ہو، اس کو یہاں پر روزگار ملے گا۔ ایپ ڈاؤن لوڈ کریں، رجسٹریشن کریں اور اپنا روزگار ڈھونڈیں۔" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Noto+Sans:wght@600;800&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --green:#0a6b38; --green-dark:#074d27; --green-soft:#e6f3ea;
+        --amber:#d98a06;
+        --bg:#f5f8f5; --surface:#ffffff;
+        --ink:#14231a; --ink-soft:#43554a; --line:#d7e2d9;
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --green:#2fae66; --green-dark:#7fd6a4; --green-soft:#123324;
+          --amber:#f0aa2e;
+          --bg:#0d1510; --surface:#15211a;
+          --ink:#eef5f0; --ink-soft:#b7c8bc; --line:#2b3f31;
+        }
+      }
+      *{box-sizing:border-box}
+      body{margin:0;background:var(--bg);color:var(--ink);
+        font-family:"Noto Nastaliq Urdu","Noto Sans",system-ui,sans-serif;
+        font-size:18px;line-height:2.1;}
+      .en{font-family:"Noto Sans",system-ui,sans-serif;line-height:1.4}
+      main{max-width:640px;margin:0 auto;padding:48px 20px 40px;text-align:center}
+
+      .badge{width:72px;height:72px;margin:0 auto 10px;border-radius:18px;background:var(--green);display:grid;place-items:center}
+      .badge svg{width:42px;height:42px}
+      h1{font-size:2.2rem;line-height:2;margin:0;font-weight:700;color:var(--green-dark)}
+      .name-en{font-size:.85rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);margin:2px 0 26px}
+
+      .intro{font-size:1.3rem;line-height:2.2;margin:0 0 10px}
+      .intro strong{color:var(--green-dark)}
+      .sub{font-size:1.15rem;line-height:2.15;color:var(--ink-soft);margin:0 0 18px}
+      .home-line{font-size:1.15rem;line-height:2.15;font-weight:600;color:var(--green-dark);
+        background:var(--green-soft);border-radius:14px;padding:14px 22px;margin:0 0 34px}
+      .tr{display:block;font-family:"Noto Sans",system-ui,sans-serif;font-size:.8em;
+        line-height:1.55;font-weight:600;color:var(--ink-soft)}
+      .home-line .tr{color:var(--green-dark);opacity:.75}
+      .step-text{display:block}
+      .btn-text{display:flex;flex-direction:column;line-height:1.7;text-align:center}
+      .btn-en{font-size:.78rem;font-weight:800;letter-spacing:.05em;line-height:1.4}
+
+      .steps{background:var(--surface);border:1px solid var(--line);border-radius:16px;
+        padding:26px 26px 20px;text-align:start;margin-bottom:30px}
+      .steps ol{list-style:none;margin:0;padding:0;counter-reset:step}
+      .steps li{counter-increment:step;display:flex;gap:16px;align-items:flex-start;
+        font-size:1.12rem;line-height:2.05;padding:10px 0}
+      .steps li + li{border-top:1px solid var(--line)}
+      .steps li::before{content:counter(step);flex:0 0 40px;width:40px;height:40px;margin-top:6px;
+        border-radius:50%;background:var(--green-soft);color:var(--green);
+        display:grid;place-items:center;font-family:"Noto Sans",sans-serif;font-weight:800;font-size:1.05rem;line-height:1}
+
+      .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;
+        background:var(--amber);color:#fff;text-decoration:none;font-family:inherit;font-weight:700;
+        font-size:1.25rem;line-height:1.9;border-radius:14px;padding:14px 34px;min-height:56px;
+        box-shadow:0 6px 18px rgba(217,138,6,.28)}
+      .btn:active{transform:translateY(1px)}
+      footer{margin-top:44px;color:var(--ink-soft);font-size:.95rem}
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 20V9.5L12 4l8 5.5V20a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 20Z" fill="#fff" opacity=".28"/><path d="M9.2 20v-5.2c0-.6.4-1 1-1h3.6c.6 0 1 .4 1 1V20" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><path d="M14.8 4.6l.7 1.4 1.5.2-1.1 1.1.3 1.5-1.4-.7-1.3.7.2-1.5-1-1.1 1.5-.2.6-1.4Z" fill="#fff"/></svg>
+      </div>
+      <h1>روزگار پاکستان</h1>
+      <p class="name-en en" dir="ltr">Rozgar Pakistan</p>
+
+      <p class="intro">ہم آپ لوگوں کے لیے ایک سہولت لے کر آئے ہیں — <strong>روزگار پاکستان</strong>۔<span class="tr" dir="ltr" lang="en">We have brought a facility for you — Rozgar Pakistan.</span></p>
+      <p class="sub">تاکہ جس کا روزگار نہ ہو، اس کو یہاں پر روزگار ملے گا۔<span class="tr" dir="ltr" lang="en">So that anyone who does not have work will find work here.</span></p>
+      <p class="home-line">اب گھر بیٹھے روزگار ڈھونڈیں، آپ کو باہر جانے کی ضرورت نہیں ہے، بس گھر بیٹھے روزگار ڈھونڈیں اور اس کے بعد روزگار پر جائیں۔<span class="tr" dir="ltr" lang="en">Now find work from home. You do not need to go out — just find work sitting at home, and then go to the work.</span></p>
+
+      <div class="steps">
+        <ol>
+          <li><span class="step-text">یہاں سے ایپ ڈاؤن لوڈ کریں۔<span class="tr" dir="ltr" lang="en">Download the app from here.</span></span></li>
+          <li><span class="step-text">ایپ میں جا کر وہاں پر اپنا رجسٹریشن کریں۔<span class="tr" dir="ltr" lang="en">Go into the app and register yourself there.</span></span></li>
+          <li><span class="step-text">اور وہاں سے اپنا روزگار ڈھونڈیں۔<span class="tr" dir="ltr" lang="en">And find your work from there.</span></span></li>
+        </ol>
+      </div>
+
+      <a class="btn" href="https://github.com/rozgerpakistan/rozgar-pakistan-online/releases/download/v13/RozgarPakistan-v13-release.apk" download="RozgarPakistan-v13-release.apk">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v11m0 0 4.2-4.2M12 14 7.8 9.8" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <span class="btn-text">ایپ ڈاؤن لوڈ کریں<span class="btn-en en" dir="ltr" lang="en">Download the App</span></span>
+      </a>
+
+      <footer>روزگار پاکستان<span class="tr" dir="ltr" lang="en">Rozgar Pakistan</span></footer>
+    </main>
+  </body>
+</html>
